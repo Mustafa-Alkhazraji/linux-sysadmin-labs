@@ -1,0 +1,12 @@
+Vagrant.configure("2") do |config|
+  config.vm.box = "ubuntu/jammy64"
+  config.vm.hostname = "app01"
+
+  config.vm.provider "virtualbox" do |virtualbox|
+    virtualbox.name = "acme-internal-systems-app01"
+    virtualbox.cpus = 1
+    virtualbox.memory = 1536
+  end
+
+  config.vm.provision "shell", path: "scripts/provision.sh"
+end
