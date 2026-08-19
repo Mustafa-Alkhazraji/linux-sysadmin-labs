@@ -13,9 +13,9 @@ Each lab is an independent, realistic environment containing:
 
 ## Labs
 
-### Lab 01: Shared Directory Access Incident
+### Lab 01: Application Access Incident
 
-Investigate a team member's loss of access to a shared application resource on an Ubuntu 22.04 server.
+Investigate an internal application's inability to load a required configuration resource on an Ubuntu 22.04 server.
 
-See [01-shared-directory-access](01-shared-directory-access/README.md) to start.
+See [01-application-access-incident](01-application-access-incident/README.md) to start.
 
