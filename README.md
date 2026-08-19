@@ -1,15 +1,22 @@
-# 🐧 Linux SysAdmin & Cloud Security Labs
+# Linux SysAdmin & Cloud Security Labs
 
-Welcome to my Linux SysAdmin practical labs repository! 
-This project contains a series of hands-on, scenario-based labs built using **Vagrant** and **Bash Scripting**.
+Welcome to a collection of hands-on, scenario-based Linux administration labs built with **Vagrant**, **VirtualBox**, and **Bash**.
 
-## 🎯 Project Goal
-The objective of these labs is to build real-world troubleshooting and system administration skills necessary for **Cloud Security** and **Infrastructure Management**, moving away from memorizing commands to actual problem-solving.
+## Project Goal
+The objective is to build practical troubleshooting and system administration skills for cloud security and DevSecOps work through investigation rather than command memorization.
 
-## 🏗️ Architecture
-Each lab acts as an independent realistic environment containing:
+## Architecture
+Each lab is an independent, realistic environment containing:
 - `Vagrantfile`: Infrastructure as Code to provision the VM.
 - `provision.sh`: Script to configure the scenario and intentionally break/hide things.
 - `validate.sh`: A bash script to automatically verify the solution.
-- `evidence.txt`: The proof of resolving the incident.
+- `evidence/`: The learner's incident evidence.
+
+## Labs
+
+### Lab 01: Shared Directory Access Incident
+
+Investigate a team member's loss of access to a shared application resource on an Ubuntu 22.04 server.
+
+See [01-shared-directory-access](01-shared-directory-access/README.md) to start.
 

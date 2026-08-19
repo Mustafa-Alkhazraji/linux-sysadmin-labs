@@ -42,10 +42,7 @@ Your task is to investigate the incident as a junior Linux systems administrator
 ├── scripts/
 │   ├── provision.sh
 │   └── validate.sh
-├── evidence/
-└── instructor/
-    ├── HINTS.md
-    └── SOLUTION.md
+└── incident-report
 ```
 
 The guest copies the validator to `/opt/lab/validate.sh` and creates `/opt/lab/evidence/` for the incident report.
@@ -71,19 +68,6 @@ sudo /opt/lab/validate.sh
 
 The validator inspects the resulting system state and tests the affected user's access. It does not check command history.
 
-## Evidence
-
-After resolving the incident, create `/opt/lab/evidence/stage1_report.txt`. Include:
-
-- affected user
-- affected resource
-- observed symptom
-- investigation performed
-- root cause
-- fix applied
-- verification performed
-
-Do not copy the instructor files into the VM or use them as the incident report.
 
 ## Reset
 
