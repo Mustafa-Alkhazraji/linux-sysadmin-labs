@@ -10,7 +10,6 @@ Each lab is an independent, realistic environment containing:
 - `Vagrantfile`: Infrastructure as Code to provision the VM.
 - `provision.sh`: Script to configure the scenario and intentionally break/hide things.
 - `validate.sh`: A bash script to automatically verify the solution.
-- `evidence/`: The learner's incident evidence.
 
 ## Labs
 
